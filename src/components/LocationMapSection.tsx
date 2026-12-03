@@ -20,8 +20,20 @@ function ShowroomMapCanvas() {
   const status = useApiLoadingStatus();
   const [markerRef, marker] = useAdvancedMarkerRef();
   const [infoOpen, setInfoOpen] = useState(true);
+  const [fallbackActive, setFallbackActive] = useState(false);
+
+  useEffect(() => {
+    const onFailure = () => setFallbackActive(true);
+    window.addEventListener('gmp-auth-failure', onFailure);
+    window.addEventListener('gmp-quota-exceeded', onFailure);
+    return () => {
+      window.removeEventListener('gmp-auth-failure', onFailure);
+      window.removeEventListener('gmp-quota-exceeded', onFailure);
+    };
+  }, []);
 
   if (
+    fallbackActive ||
     status === APILoadingStatus.FAILED ||
     status === APILoadingStatus.AUTH_FAILURE
   ) {

@@ -8,6 +8,7 @@ import { GallerySection } from './components/GallerySection';
 import { HeroSection } from './components/HeroSection';
 import { LocationMapSection } from './components/LocationMapSection';
 import { Navbar } from './components/Navbar';
+import { ProjectZipBanner } from './components/ProjectZipBanner';
 import { ServicesSection } from './components/ServicesSection';
 
 export default function App() {
@@ -52,6 +53,7 @@ export default function App() {
 
         <Footer />
         <FloatingWhatsApp />
+        <ProjectZipBanner />
       </div>
     </MotionConfig>
   );

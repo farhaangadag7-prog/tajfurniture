@@ -3,9 +3,9 @@ import { createRoot } from 'react-dom/client';
 import App from './App.tsx';
 import './index.css';
 
-// Tier 1 Google Maps Platform Demo Key Quota Defense
+// Tier 1 Google Maps Platform Demo Key Quota & Auth Defense
 (window as unknown as { gm_authFailure?: () => void }).gm_authFailure = () => {
-  window.dispatchEvent(new CustomEvent('gmp-quota-exceeded'));
+  window.dispatchEvent(new CustomEvent('gmp-auth-failure'));
 };
 
 const origConsoleError = console.error;

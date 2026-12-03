@@ -58,7 +58,7 @@ export function HeroSection() {
       {/* Architectural Foreground Composition matching reference */}
       <motion.div
         style={prefersReducedMotion ? undefined : { y: textY, opacity: textOpacity }}
-        className="relative z-10 h-full max-w-[1380px] mx-auto px-5 sm:px-8 lg:px-12 pt-24 pb-10 sm:pb-14 flex flex-col justify-between"
+        className="relative z-10 h-full max-w-[1380px] mx-auto px-5 sm:px-8 lg:px-12 pt-24 pb-24 flex flex-col justify-between"
       >
         {/* Upper-to-mid stepped typographic centerpiece */}
         <div className="my-auto pt-4 sm:pt-8">
