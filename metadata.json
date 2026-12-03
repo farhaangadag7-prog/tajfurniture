@@ -1,0 +1,6 @@
+{
+  "name": "Taj Furniture",
+  "description": "Handcrafted furniture manufacturing, customized woodwork, home and office furnishings, and kitchen cabinet repair in Corlim, Old Goa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
